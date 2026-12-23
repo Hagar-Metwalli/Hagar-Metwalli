@@ -1,4 +1,4 @@
-# Hi, I'm Hagar Metwali 👋
+# Hi, I'm Hagar Metwalli 👋
 
 I'm a .NET backend developer from Egypt with 5 years of experience building APIs and integrations.
 
